@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/decision-delay-visualizer/static/css/main.731503f8.css",
+    "main.js": "/decision-delay-visualizer/static/js/main.01647be0.js",
+    "index.html": "/decision-delay-visualizer/index.html",
+    "main.731503f8.css.map": "/decision-delay-visualizer/static/css/main.731503f8.css.map",
+    "main.01647be0.js.map": "/decision-delay-visualizer/static/js/main.01647be0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.731503f8.css",
+    "static/js/main.01647be0.js"
+  ]
+}
